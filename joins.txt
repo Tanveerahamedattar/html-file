@@ -1,0 +1,13 @@
+
+SELECT 
+    e1.ename, e2.ename, d1.loc, d2.loc, e3.ename, d3.loc, SUM(e1.sal)
+FROM emp e1
+INNER JOIN emp e2 ON e1.mgr = e2.empno
+INNER JOIN emp e3 ON e2.mgr = e3.empno
+INNER JOIN dept d1 ON e1.deptno = d1.deptno
+INNER JOIN dept d2 ON e2.deptno = d2.deptno
+INNER JOIN dept d3 ON e3.deptno = d3.deptno
+where (sal)>9000
+GROUP BY 
+    e1.ename, e2.ename, d1.loc, d2.loc, e3.ename, d3.loc
+;

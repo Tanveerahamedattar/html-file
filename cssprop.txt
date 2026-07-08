@@ -1,0 +1,59 @@
+}
+html{
+  font-size: 62.5%;
+
+}
+
+
+
+.para2,.para3,.para4{
+  width: 45%;
+  border: 2px solid rgb(240, 240, 240);
+  margin-left: 12px;
+  text-align: justify;
+  font-size: 1.6rem;
+}
+
+
+
+@media(max-width:64.5em)
+{
+    html{
+    font-size:62.5%
+    }
+    .navbar{
+        border: 2px solid rgb(128, 2, 25);
+        font-size: 1.5rem;
+    }
+
+}
+
+
+@media (max-width:48em) {
+    html{
+    font-size: 58%; 
+    }
+    .navbar{
+        border: 2px solid rgb(19, 19, 19);
+        font-size: 1.5rem;
+    }
+}
+
+
+
+
+
+
+@media(max-width:15.25em)
+{
+    html{
+    font-size: 43.75%; 
+    }
+    .navbar{
+        border: 2px solid rgb(224, 10, 46);
+        font-size: 2rem;
+        gap:1rem;
+    }
+}
+
+

@@ -1,0 +1,22 @@
+<!Doctype html>
+<html>
+<head>
+
+</head>
+<body>
+
+<form>
+<label for ="name">Enter name:</label>
+<input type="text" id="name" name="name">
+<label for="email">Enter email:</label>
+<input type="email" id="email" name="email">
+<label for="tel" >Enter tel:</label>
+<input type="tel" id="tel" name="tel">
+<label for="number">Enter number</Label>
+<input type="number" id="number" name="number">
+<label for="password">Enter Passww 
+</form>
+
+
+</body>
+</html>

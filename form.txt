@@ -1,0 +1,70 @@
+
+
+forms are used for taking input from the use
+
+2Attributes in form element
+
+  !action=it specifies where data to be sent !where its stored.
+  !method="post" means sending data
+  !method="get" means setting  data
+ 
+<form action="/api/vl/journals"  method="post">
+<!input fields!>
+</form>
+
+user input fields
+<label for="name">enter name</label>
+<input type="text" id="" name=""required>
+
+<label for="Password">Password</label>
+<input type="password" id="" name=""required>
+
+<label for="email">email</label>
+<input type="email" id="" name=""required>
+
+<label for="date">Date</label>
+<input type="date" id="" name=""required>
+
+<label for="Tel">Ph_no</label>
+<input type="tel" id="" name=""required>
+
+<label for="Number">Number</label>
+<input type="number" id="" name=""required min=4>
+
+<input type="submit">
+<input type="reset"> 
+
+<br>
+Selection inputs(CHOICES)
+
+<input type="radio" id="html" name="">
+<label for="html">HTML</label
+
+<input type="radio" id="css" name="css">
+<label for="html">CSS</label>
+
+<br>
+DROPDOWN
+
+<label for ="cars">choose a car</label>
+
+<select name="cars" id="cars">
+<option value="volvo">Volvo</option>
+<option value="audi">Audi</option>
+<option value="bently">Bently</option>
+<option value="jaguar">jaguar</option>
+</select>
+<br>
+
+TextArea
+
+<label for="Review">Review</label>
+<textarea id="" name="" rows="" cols="">
+</textarea>
+
+@Imp Attributes
+
+min
+ma
+minlength
+maxlength

@@ -1,0 +1,9 @@
+
+form{
+  border: 2px solid black;
+  line-height: 60px;
+  margin: 40px 40px ;
+  border-radius: 8px;
+  text-align: center;
+  width: 30%;
+}

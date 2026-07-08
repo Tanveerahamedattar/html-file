@@ -1,0 +1,6 @@
+select d2.dname,e2.ename,sum(e1.sal)
+from emp e1
+join emp e2 on e1.mgr=e2.empno
+join dept d2 on e2.deptno=d2.deptno
+group by d2.dname,e2.ename
+;

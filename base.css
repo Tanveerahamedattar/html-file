@@ -1,0 +1,88 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+*{
+  
+  padding: 0;
+  margin: 0;
+}
+html{
+    font-size: 62.5%;
+  box-sizing: border-box; 
+}
+h1{
+  background-color: rgb(255, 247, 247);
+  text-align: center;
+  line-height: 6rem;
+  border-radius: 10px;
+  margin-left:  0.5rem;
+  margin-top: 0.5rem;
+  margin-right: 0.5rem;
+  font-size: x-large;
+color: chocolate;
+height: 6rem;
+}
+.navbar{
+  border: 0.9px solid rgb(244, 242, 242);
+  display: flex;
+  justify-content: space-around;
+  margin-left:  0.5rem;
+  margin-top: 0.5rem;
+  margin-right: 0.5rem;
+  height: 2rem;
+  border-radius: 4rem;
+
+}
+.navbar a{
+  font-size: 1.5rem;
+  text-decoration: none;
+color: rgb(41, 41, 41);
+}
+
+.hero-sec{
+display: flex;
+flex-wrap: wrap;
+width: 100%;
+background-color: rgb(255, 255, 255);
+gap: 2rem;
+justify-content: space-around;
+margin-top:3rem ;
+}
+.hero-sec a{
+  color: rgb(57, 57, 57);
+}
+.hero1,.hero2,.hero3{
+border: 1px solid rgb(249, 248, 248);
+width: 45%;
+}
+
+.img{
+  width: 490px;        /* Set your desired width */
+  height: 360px;       /* Set your desired height */
+  object-fit: cover;   /* Crops the image to fit without distortion */
+}
+
+
+
+
+
+
+
+@media(max-width:60em)
+{
+  html{
+    font-size: 58%;
+  }
+  .hero-sec{
+display: flex;
+flex-direction: column;
+}
+.hero1,.hero2,.hero3{
+border: 1px solid rgb(249, 248, 248);
+width: 100%;
+padding: 1.8rem;
+
+}
+
+}

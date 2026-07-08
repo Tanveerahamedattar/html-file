@@ -1,0 +1,75 @@
+
+
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box; 
+}
+html{
+  font-size: 62.5%;
+
+}
+.navbar{
+height: auto;
+width: auto;
+border: 2px solid black;
+display: flex;
+justify-content: space-around;
+border-radius: 20px;
+font-size: 1.8rem;
+margin-top: 2px;
+gap:4px
+}
+
+
+
+
+
+
+div img{
+      image-rendering: pixelated; 
+
+}
+
+
+@media(max-width:64.5em)
+{
+    html{
+    font-size:62.5%
+    }
+    .navbar{
+        border: 2px solid rgb(128, 2, 25);
+        font-size: 1.5rem;
+    }
+
+}
+
+
+@media (max-width:48em) {
+    html{
+    font-size: 58%; 
+    }
+    .navbar{
+        border: 2px solid rgb(19, 19, 19);
+        font-size: 1.5rem;
+    }
+}
+
+
+
+
+
+
+@media(max-width:15.25em)
+{
+    html{
+    font-size: 43.75%; 
+    }
+    .navbar{
+        border: 2px solid rgb(224, 10, 46);
+        font-size: 2rem;
+        gap:1rem;
+    }
+}
+
+

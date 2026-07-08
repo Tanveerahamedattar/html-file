@@ -1,0 +1,7 @@
+package  Demo.org;
+import java.sql.*;
+import java.util.Scanner;
+public class JaiHo
+{
+public static void main(String[]args)
+{

@@ -1,0 +1,135 @@
+
+body{
+  margin: 10px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navbar{
+  background-color: rgb(250, 250, 251);
+  width: 100%;
+  height: 60px;
+  border: solid rgb(242, 234, 234) 2px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 32px;
+}
+.flex2{
+display: flex;
+min-width: 0px;
+flex-wrap: wrap;
+gap:5px;
+}
+button{
+      min-width: 5px;
+  padding: 5px 5px 5px ;
+  border-radius: 17px;
+  cursor: pointer;
+  border: none;
+}
+
+h2{
+    flex: 1 1 auto;
+    width:50%;
+    min-width: 250px;
+    display: flex;
+    align-items: center;
+    margin-right: 50px;
+}
+.flex1{
+  display: flex;
+  justify-content: flex-start;
+}
+.hero-section{
+  width: 100%;
+  max-width: 1130px;
+  border:  rgb(186, 185, 185) solid 2px;
+  margin:30px auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+.hero-1{
+  margin-top: 23px;
+  margin-left: 20px;
+  margin-right: 0px;
+  flex: 1 1 300px;
+  width: 100%;
+ }
+.hero-section{
+  width: 100%;
+  max-width: 1130px;
+  border:  rgb(186, 185, 185) solid 2px;
+  margin-top:100px;
+  margin-right: auto;
+  display: flex;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+}
+.hero-1{
+  margin-top: 23px;
+  margin-left: 20px;
+  margin-right: 20px;
+  height: 250px;
+  flex: 1 1 250px;
+  border: 2px solid black;
+}
+.hero-1 img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  border-radius: 10px;
+}
+.footer{
+  width: auto;
+  height: auto;
+  padding: 60px;
+  border: 2px solid  black;
+  display: flex;
+  flex-grow: 1;
+  justify-content: space-between;
+  line-height: 40px;
+  border-radius: 20px;
+  background-color: cadetblue;
+}
+.foot-1{
+  display: flex;
+  flex-direction:column ;
+}
+.link{
+  display: flex;
+  justify-content:space-between;
+}
+a{
+  text-decoration:none;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: 300px 300px 300px ;
+  grid-template-rows:   300px;
+  border: 0.1rem solid black;
+  height: 70rem; 
+  gap:20px;
+  align-content: space-evenly;
+  justify-content: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+ h3{
+  border: 2px solid black;
+}
+h4{
+ border: 2px solid black;
+  align-self:center ; 
+}
+@media (max-width:45.5em){
+    html{
+      padding-left:45px ;
+    } 
+    .flex2{
+      flex-direction: column;
+    }       
+    
+}

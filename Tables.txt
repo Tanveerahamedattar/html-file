@@ -1,0 +1,38 @@
+<table>
+	
+	<thead>
+
+		<tr>
+			<th >Event</thead>
+			<th>Fight</thead>
+			<th>time</thead>
+			<th>price</thead>
+
+		</tr>
+	
+	</thead>
+
+	<body>	
+	<tr>
+		<td>UFC231</td>	
+		<td>mcgregor vs mendes</td>	
+		<td>12:00</td>	
+		<td>$30000</td>	
+
+	</tr>
+		<td>UFC230</td>	
+		<td>jdm vs islam</td>	
+		<td>2:00</td>	
+		<td>$38000</td>			
+
+	<tr>
+		<td>UFC231</td>	
+		<td>jon jones vs cormier3</td>	
+		<td>4:00</td>	
+		<td>$50000</td>	
+	</tr>
+	</body>
+
+
+
+</table>

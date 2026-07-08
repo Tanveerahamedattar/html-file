@@ -1,0 +1,33 @@
+create table Depart(
+Did number(3) primary key,
+Dname varchar(20) not null,
+Dloc varchar(20));
+
+insert into Depart values(1,'Civil','Manipur');
+insert into Depart values(2,'CS','Jhalgaav');
+insert into Depart values(3,'Civil','Malegaav');
+insert into Depart values(4,'IT','Tripura');
+
+
+
+
+create table Employ(
+Eid varchar(10) primary key,
+Ename varchar(20) not null,
+Esal number(5,2),
+hire Date,
+Did number,
+constraint fk_Depart FOREIGN KEY (Did) references Depart(Did));
+
+
+
+insert into Employ values('E1','Abhi',3000,'12-MAR-1998',3);
+
+ERROR at line 1:
+ORA-02291: integrity constraint (HR.FK_DEPART) violated - parent key not found
+
+
+ select ename
+  from emp
+    where sal>(select avg(sal) from emp group by  deptno);
+  
